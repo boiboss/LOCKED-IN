@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">Pause</string>
+  <string name="service_desc">Detects which app is in front so Pause can show its check-in. Screen content is not read.</string>
+</resources>
